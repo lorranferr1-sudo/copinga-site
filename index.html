@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Impressão digital, cópias e comunicação visual com qualidade e agilidade." />
+    <title>Prisma | Impressão & Comunicação Visual</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="inicio">
+      <div class="container header-inner">
+        <a class="brand" href="#inicio" aria-label="Copingá - início">
+          <span class="header-logo"><img src="assets/logo-copinga.png" alt="Copiadora Copingá" /></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+        <nav class="main-nav" aria-label="Navegação principal">
+          <a class="phone-link" href="tel:+554432234171">(44) 3223-4171</a>
+          <a href="#quem-somos">Quem somos</a>
+          <a href="#servicos">Serviços</a>
+          <a href="#produtos">Produtos</a>
+          <a class="nav-cta" href="#contato">Contato</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-slides" aria-hidden="true">
+          <div class="hero-slide slide-store active"></div>
+          <div class="hero-slide slide-plan"></div>
+          <div class="hero-slide slide-workshop"></div>
+          <div class="hero-slide slide-studio"></div>
+          <div class="hero-slide slide-color"></div>
+        </div>
+        <div class="hero-content">
+          <p class="hero-kicker">Desde 1986 entregando comprometimento e qualidade</p>
+          <h1 id="hero-title">Impressão rápida e profissional em <span>Maringá</span></h1>
+          <div class="hero-highlight">Entrega mais rápida de Maringá</div>
+          <a class="button button-primary hero-button" href="https://wa.me/5544999999999?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento." target="_blank" rel="noreferrer">Solicitar orçamento <span>→</span></a>
+        </div>
+        <div class="hero-controls" aria-label="Escolher imagem de destaque">
+          <button class="active" type="button" aria-label="Mostrar foto 1" aria-current="true"></button>
+          <button type="button" aria-label="Mostrar foto 2"></button>
+          <button type="button" aria-label="Mostrar foto 3"></button>
+          <button type="button" aria-label="Mostrar foto 4"></button>
+          <button type="button" aria-label="Mostrar foto 5"></button>
+        </div>
+        <a class="scroll-cue" href="#quem-somos" aria-label="Ir para quem somos">⌄</a>
+      </section>
+
+      <section class="about" id="quem-somos">
+        <div class="container about-grid">
+          <div class="about-copy reveal">
+            <p class="eyebrow">Experiência que você pode confiar</p>
+            <h2>Qualidade e comprometimento em cada projeto.</h2>
+            <p>Somos especialistas em impressão e comunicação visual para empresas, profissionais e pessoas que querem transformar boas ideias em materiais marcantes.</p>
+            <p>Unimos atendimento próximo, tecnologia atual e acabamento cuidadoso para entregar agilidade sem abrir mão da qualidade.</p>
+            <a class="text-link" href="#contato">Conte seu projeto para nós <span>→</span></a>
+          </div>
+          <div class="about-art reveal" aria-label="Demonstração de projetos gráficos">
+            <div class="red-block"></div>
+            <div class="about-photo-card"><img src="assets/cliente-planta-arquitetonica.png" alt="Pessoa apresentando uma planta arquitetônica impressa" /></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="services section" id="servicos">
+        <div class="container">
+          <div class="section-heading reveal"><p class="eyebrow">O que fazemos</p><h2>Nossos serviços</h2></div>
+          <div class="service-grid">
+            <article class="service-card reveal"><span class="icon">▤</span><h3>Copiadora</h3><p>Digitalizações, cópias coloridas e em preto e branco, encadernações, plastificações e materiais personalizados.</p><a href="#contato">Solicitar orçamento</a></article>
+            <article class="service-card featured reveal"><span class="icon">◇</span><h3>Comunicação visual</h3><p>Placas, banners, faixas, adesivos, fachadas e projetos que deixam sua marca visível em qualquer formato.</p><a href="#contato">Solicitar orçamento</a></article>
+            <article class="service-card reveal"><span class="icon">▣</span><h3>Impressão digital</h3><p>Impressões em alta definição, pequenos e grandes formatos, com cores vivas e acabamento profissional.</p><a href="#contato">Solicitar orçamento</a></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="products section" id="produtos">
+        <div class="container">
+          <div class="section-heading light reveal"><p class="eyebrow">Feito sob medida</p><h2>Produtos que fazem sua marca aparecer</h2></div>
+          <div class="product-grid">
+            <article class="product-card reveal"><span>01</span><h3>Banners e faixas</h3><p>Comunicação de alto impacto para ações, eventos e pontos de venda.</p></article>
+            <article class="product-card reveal"><span>02</span><h3>Adesivos</h3><p>Recortes, rótulos e aplicações personalizadas para diferentes superfícies.</p></article>
+            <article class="product-card reveal"><span>03</span><h3>Cartões e folders</h3><p>Materiais comerciais com impressão nítida e acabamento impecável.</p></article>
+            <article class="product-card reveal"><span>04</span><h3>Projetos especiais</h3><p>Soluções criadas de acordo com a necessidade e o tamanho da sua ideia.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contato">
+        <div class="map-panel" aria-label="Localização da empresa">
+          <iframe src="https://www.google.com/maps?q=R.%20Ver.%20Bas%C3%ADlio%20Sautchuk%2C%20133%20-%20Zona%2001%2C%20Maring%C3%A1%20-%20PR%2C%2087013-250&output=embed" title="Mapa da Copiadora Copingá" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <div class="map-card"><strong>Copiadora Copingá</strong><span>R. Ver. Basílio Sautchuk, 133<br />Zona 01, Maringá - PR</span><a href="https://www.google.com/maps/search/?api=1&query=R.%20Ver.%20Bas%C3%ADlio%20Sautchuk%2C%20133%2C%20Maring%C3%A1%20-%20PR%2C%2087013-250" target="_blank" rel="noreferrer">Abrir no mapa ↗</a></div>
+        </div>
+        <div class="contact-panel">
+          <p class="eyebrow">Vamos conversar?</p>
+          <h2>Fale conosco</h2>
+          <p class="contact-intro">Envie os detalhes do seu projeto e receba um orçamento personalizado.</p>
+          <ul>
+            <li><span>⌖</span><p>R. Ver. Basílio Sautchuk, 133<br />Zona 01, Maringá - PR, 87013-250</p></li>
+            <li><span>☎</span><a href="tel:+554432234171">(44) 3223-4171</a></li>
+            <li><span>◉</span><a href="https://wa.me/5544999999999" target="_blank" rel="noreferrer">(44) 99999-9999</a></li>
+            <li><span>@</span><a href="mailto:contato@prismagrafica.com.br">contato@prismagrafica.com.br</a></li>
+          </ul>
+          <a class="button button-light" href="https://wa.me/5544999999999?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento." target="_blank" rel="noreferrer">Pedir orçamento pelo WhatsApp</a>
+        </div>
+      </section>
+    </main>
+
+    <a class="whatsapp" href="https://wa.me/5544999999999?text=Olá!%20Gostaria%20de%20um%20orçamento." target="_blank" rel="noreferrer" aria-label="Falar pelo WhatsApp">
+      <svg viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M16.04 3.2A12.7 12.7 0 0 0 5.08 22.3L3.2 28.8l6.67-1.75A12.8 12.8 0 1 0 16.04 3.2Zm0 23.35c-2.08 0-4.12-.56-5.9-1.62l-.42-.25-3.96 1.04 1.06-3.86-.27-.43a10.5 10.5 0 1 1 9.49 5.12Zm5.76-7.86c-.32-.16-1.86-.92-2.15-1.02-.29-.11-.5-.16-.71.16-.21.31-.82 1.02-1 1.23-.19.21-.37.24-.69.08-.31-.16-1.33-.49-2.54-1.57a9.5 9.5 0 0 1-1.76-2.19c-.18-.31-.02-.48.14-.64l.47-.55c.16-.18.21-.31.31-.52.11-.21.06-.4-.02-.55-.08-.16-.71-1.72-.98-2.35-.26-.62-.52-.53-.71-.54h-.61c-.21 0-.55.08-.84.4-.29.31-1.1 1.08-1.1 2.64s1.13 3.06 1.29 3.27c.16.21 2.23 3.41 5.4 4.78.75.33 1.34.52 1.8.66.76.24 1.44.21 1.99.13.61-.09 1.86-.76 2.12-1.5.27-.73.27-1.36.19-1.49-.08-.13-.29-.21-.61-.37Z" />
+      </svg>
+    </a>
+    <footer>
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span>© <span id="year"></span> Copiadora Copingá</span>
+          <span class="footer-legal">CNPJ: 01.358.596/0001-69<br />Razão Social: DLGR Copiadora Copingá</span>
+        </div>
+        <a id="back-to-top" href="#inicio">Voltar ao topo ↑</a>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
